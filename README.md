@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0131-palindrome-partitioning](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0131-palindrome-partitioning) |
 | [0647-palindromic-substrings](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0647-palindromic-substrings) |
+| [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Greedy
 |  |
 | ------- |
@@ -52,4 +53,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0214-shortest-palindrome) |
+## Array
+|  |
+| ------- |
+| [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+## Binary Search
+|  |
+| ------- |
+| [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+## Sorting
+|  |
+| ------- |
+| [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 <!---LeetCode Topics End-->

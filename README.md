@@ -56,11 +56,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0704-binary-search) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0704-binary-search) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Sorting

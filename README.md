@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0069-sqrtx) |
+| [1401-circle-and-rectangle-overlapping](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Newton's Method
 |  |
 | ------- |
@@ -89,4 +90,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0374-guess-number-higher-or-lower) |
+## Geometry
+|  |
+| ------- |
+| [1401-circle-and-rectangle-overlapping](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1401-circle-and-rectangle-overlapping) |
 <!---LeetCode Topics End-->

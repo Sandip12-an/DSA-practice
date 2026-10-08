@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Binary Search
 |  |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0981-time-based-key-value-store) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Sorting
 |  |

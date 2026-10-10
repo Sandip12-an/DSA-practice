@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0647-palindromic-substrings](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0680-valid-palindrome-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0876-middle-of-the-linked-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## String
 |  |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |

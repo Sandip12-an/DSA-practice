@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0148-sort-list) |
 | [0202-happy-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0287-find-the-duplicate-number) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0148-sort-list) |
 | [1096-brace-expansion-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1096-brace-expansion-ii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Math
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0148-sort-list) |
 ## Hash Table
 |  |
 | ------- |
@@ -171,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0025-reverse-nodes-in-k-group) |
 | [0092-reverse-linked-list-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0876-middle-of-the-linked-list) |
@@ -204,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |

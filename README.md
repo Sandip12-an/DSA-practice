@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0287-find-the-duplicate-number) |
+| [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 | [0647-palindromic-substrings](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0876-middle-of-the-linked-list) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0410-split-array-largest-sum) |
+| [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 | [0704-binary-search](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0202-happy-number) |
+| [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 | [0981-time-based-key-value-store](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0981-time-based-key-value-store) |
 | [1096-brace-expansion-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1096-brace-expansion-ii) |
 ## Design
@@ -196,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0287-find-the-duplicate-number) |
+| [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 ## Bit Manipulation
 |  |
 | ------- |

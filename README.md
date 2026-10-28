@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0287-find-the-duplicate-number) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0739-daily-temperatures) |
@@ -235,6 +237,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0739-daily-temperatures) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->

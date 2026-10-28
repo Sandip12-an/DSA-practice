@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0739-daily-temperatures) |
 | [1021-remove-outermost-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1096-brace-expansion-ii) |
 ## Breadth-First Search
@@ -234,4 +236,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->

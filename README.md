@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0131-palindrome-partitioning) |
 | [0214-shortest-palindrome](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0224-basic-calculator) |
+| [0227-basic-calculator-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0227-basic-calculator-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0301-remove-invalid-parentheses) |
 | [0402-remove-k-digits](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0402-remove-k-digits) |
 | [0647-palindromic-substrings](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0647-palindromic-substrings) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0224-basic-calculator) |
+| [0227-basic-calculator-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0227-basic-calculator-ii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Newton's Method
 |  |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0224-basic-calculator) |
+| [0227-basic-calculator-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |

@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0287-find-the-duplicate-number) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0002-add-two-numbers) |
 | [0069-sqrtx](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0069-sqrtx) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0202-happy-number) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Newton's Method
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0032-longest-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |

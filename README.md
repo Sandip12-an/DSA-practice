@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0410-split-array-largest-sum) |
 | [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |
+| [0641-design-circular-deque](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0875-koko-eating-bananas) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0641-design-circular-deque](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0641-design-circular-deque) |
 | [0901-online-stock-span](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0901-online-stock-span) |
 | [0981-time-based-key-value-store](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0981-time-based-key-value-store) |
 ## Stack
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
+| [0641-design-circular-deque](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0641-design-circular-deque) |
 | [0876-middle-of-the-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0876-middle-of-the-linked-list) |
 | [1669-merge-in-between-linked-lists](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1669-merge-in-between-linked-lists) |
 ## Recursion
@@ -290,4 +293,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0901-online-stock-span) |
+## Queue
+|  |
+| ------- |
+| [0641-design-circular-deque](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0641-design-circular-deque) |
 <!---LeetCode Topics End-->

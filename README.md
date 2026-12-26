@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0410-split-array-largest-sum) |
 | [0647-palindromic-substrings](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0647-palindromic-substrings) |
 | [0907-sum-of-subarray-minimums](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0907-sum-of-subarray-minimums) |
+| [1696-jump-game-vi](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1696-jump-game-vi) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Greedy
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0907-sum-of-subarray-minimums) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1696-jump-game-vi](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1696-jump-game-vi) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Binary Search
 |  |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0023-merge-k-sorted-lists) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [1696-jump-game-vi](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1696-jump-game-vi) |
 ## Merge Sort
 |  |
 | ------- |
@@ -305,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0641-design-circular-deque) |
 | [0649-dota2-senate](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0649-dota2-senate) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [1696-jump-game-vi](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1696-jump-game-vi) |
 ## Sliding Window
 |  |
 | ------- |
@@ -313,4 +317,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [1696-jump-game-vi](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1696-jump-game-vi) |
 <!---LeetCode Topics End-->

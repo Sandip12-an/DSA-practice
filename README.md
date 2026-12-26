@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0032-longest-valid-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0410-split-array-largest-sum) |
+| [0542-01-matrix](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0647-palindromic-substrings) |
 | [0907-sum-of-subarray-minimums](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0907-sum-of-subarray-minimums) |
 | [1696-jump-game-vi](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1696-jump-game-vi) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0410-split-array-largest-sum) |
 | [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |
+| [0542-01-matrix](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0542-01-matrix) |
 | [0641-design-circular-deque](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0739-daily-temperatures) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0127-word-ladder](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0127-word-ladder) |
 | [0301-remove-invalid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0301-remove-invalid-parentheses) |
+| [0542-01-matrix](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0542-01-matrix) |
 | [1096-brace-expansion-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1096-brace-expansion-ii) |
 ## Prefix Sum
 |  |
@@ -334,4 +337,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0127-word-ladder) |
+## Matrix
+|  |
+| ------- |
+| [0542-01-matrix](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0542-01-matrix) |
 <!---LeetCode Topics End-->

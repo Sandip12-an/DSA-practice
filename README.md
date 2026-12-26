@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0032-longest-valid-parentheses) |
+| [0127-word-ladder](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0131-palindrome-partitioning) |
 | [0214-shortest-palindrome](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0224-basic-calculator) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0202-happy-number) |
 | [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0102-binary-tree-level-order-traversal) |
+| [0127-word-ladder](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0127-word-ladder) |
 | [0301-remove-invalid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1096-brace-expansion-ii) |
 ## Prefix Sum
@@ -327,4 +330,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0102-binary-tree-level-order-traversal) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->

@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0875-koko-eating-bananas](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0875-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0907-sum-of-subarray-minimums) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1696-jump-game-vi](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1696-jump-game-vi) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0981-time-based-key-value-store](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0981-time-based-key-value-store) |
 | [1096-brace-expansion-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1096-brace-expansion-ii) |
 ## Design
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0410-split-array-largest-sum) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Bracket Sequences
 |  |
 | ------- |

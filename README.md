@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0287-find-the-duplicate-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 | [0647-palindromic-substrings](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0680-valid-palindrome-ii) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0217-contains-duplicate](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0217-contains-duplicate) |
 | [0287-find-the-duplicate-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0287-find-the-duplicate-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0410-split-array-largest-sum) |
 | [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0287-find-the-duplicate-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0374-guess-number-higher-or-lower) |
 | [0410-split-array-largest-sum](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0704-binary-search) |
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [1096-brace-expansion-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1096-brace-expansion-ii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Math
@@ -190,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
 | [0496-next-greater-element-i](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0496-next-greater-element-i) |
 | [0981-time-based-key-value-store](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0981-time-based-key-value-store) |

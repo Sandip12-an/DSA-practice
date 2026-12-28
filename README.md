@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
+| [0128-longest-consecutive-sequence](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0128-longest-consecutive-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0001-two-sum) |
 | [0127-word-ladder](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0127-word-ladder) |
+| [0128-longest-consecutive-sequence](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0202-happy-number) |
 | [0457-circular-array-loop](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0457-circular-array-loop) |
@@ -343,4 +345,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0542-01-matrix) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->

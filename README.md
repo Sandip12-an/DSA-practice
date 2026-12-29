@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0647-palindromic-substrings) |
 | [0649-dota2-senate](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0680-valid-palindrome-ii) |
+| [0784-letter-case-permutation](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0784-letter-case-permutation) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0981-time-based-key-value-store](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0981-time-based-key-value-store) |
 | [1021-remove-outermost-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1021-remove-outermost-parentheses) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0078-subsets) |
 | [0131-palindrome-partitioning](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0131-palindrome-partitioning) |
 | [0301-remove-invalid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0301-remove-invalid-parentheses) |
+| [0784-letter-case-permutation](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0784-letter-case-permutation) |
 | [1096-brace-expansion-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1096-brace-expansion-ii) |
 ## Rolling Hash
 |  |
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0287-find-the-duplicate-number) |
+| [0784-letter-case-permutation](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0784-letter-case-permutation) |
 ## Pigeonhole Principle
 |  |
 | ------- |

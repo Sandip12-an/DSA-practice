@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0227-basic-calculator-ii) |
+| [0257-binary-tree-paths](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0301-remove-invalid-parentheses) |
 | [0394-decode-string](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0402-remove-k-digits) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0078-subsets) |
 | [0131-palindrome-partitioning](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0216-combination-sum-iii) |
+| [0257-binary-tree-paths](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0301-remove-invalid-parentheses) |
 | [0784-letter-case-permutation](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0784-letter-case-permutation) |
 | [1096-brace-expansion-ii](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/1096-brace-expansion-ii) |
@@ -369,11 +371,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0257-binary-tree-paths) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -402,4 +406,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Sandip12-an/https-github.com-Sandip12-an-DSA-practice/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
